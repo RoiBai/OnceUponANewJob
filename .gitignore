@@ -1,0 +1,16 @@
+node_modules
+dist
+.npm-cache
+*.tsbuildinfo
+vite.config.d.ts
+vite.config.js
+.env
+.DS_Store
+npm-debug.log*
+
+# Generated source sheets / local visual debug artifacts
+public/assets/sprites/_*.png
+public/assets/sprites/*-source.png
+public/assets/sprites/*-before-eye-fix.png
+public/assets/sprites/*-sheet-alpha.png
+public/assets/sprites/codex-*-sheet.png

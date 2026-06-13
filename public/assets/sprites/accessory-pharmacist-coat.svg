@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" shape-rendering="crispEdges">
+  <rect width="256" height="256" fill="none"/>
+  <g stroke="#282431" stroke-width="8" stroke-linejoin="miter">
+    <path d="M86 48h38v34h12V48h38v46l24 20v98H56v-98l30-20z" fill="#f8f3e6"/>
+    <path d="M86 48h38v34l-18 26-20-22z" fill="#ffffff"/>
+    <path d="M136 82V48h38v38l-20 22z" fill="#ffffff"/>
+    <path d="M56 114l-24 26v54h32v-64z" fill="#f0eadc"/>
+    <path d="M198 114l24 26v54h-32v-64z" fill="#f0eadc"/>
+    <path d="M98 102l30 30 30-30v110H98z" fill="#e7edf2"/>
+  </g>
+  <rect x="116" y="48" width="20" height="42" fill="#d9e5ef"/>
+  <rect x="118" y="90" width="16" height="106" fill="#282431"/>
+  <rect x="122" y="96" width="8" height="100" fill="#3f5c8f"/>
+  <rect x="72" y="146" width="42" height="34" fill="#ffffff" stroke="#282431" stroke-width="6"/>
+  <rect x="154" y="146" width="38" height="34" fill="#ffffff" stroke="#282431" stroke-width="6"/>
+  <rect x="82" y="158" width="22" height="6" fill="#9ccf9c"/>
+  <rect x="164" y="158" width="20" height="6" fill="#efc45b"/>
+  <rect x="74" y="212" width="42" height="14" fill="#cfdbe5"/>
+  <rect x="142" y="212" width="42" height="14" fill="#cfdbe5"/>
+  <rect x="80" y="58" width="18" height="10" fill="#ffffff"/>
+  <rect x="158" y="58" width="18" height="10" fill="#ffffff"/>
+</svg>
